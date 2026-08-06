@@ -17,7 +17,7 @@
 
 ---
 
-## ⚡ About
+## About
 
 I engineer intelligent, high-throughput systems at scale. My work lives at the intersection of **machine learning research** and **production distributed systems** — fine-tuning large language models, architecting real-time data pipelines, and building backend infrastructure that doesn't break under pressure.
 
@@ -49,7 +49,7 @@ Formerly at **Hugging Face** and **DataRobot**. I've shipped ML systems serving 
 
 ---
 
-## 🔒 Confidential Work
+## Confidential Work
 
 A significant portion of my engineering work — large-scale ML systems, proprietary LLM pipelines, distributed infrastructure at enterprise scale — was built under strict NDAs and cannot be disclosed or made public. This includes projects spanning financial services, enterprise AI platforms, and production ML systems at companies I've worked with.
 
@@ -57,7 +57,7 @@ A significant portion of my engineering work — large-scale ML systems, proprie
 
 ---
 
-## 🧠 Skills
+## Skills
 
 ### Machine Learning & AI
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
