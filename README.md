@@ -41,7 +41,6 @@ Most of my recent work centers on AI tooling and intelligent automation. I'm par
 
 - 💼 [LinkedIn](https://linkedin.com/in/stephen-godspower-3088a93b8)
 - 📧 [Email](mailto:godspowerstephen894@gmail.com)
-- 🌐 [Mentrast](https://mentrast.com)
 
 Nigeria · Open to remote opportunities
 
