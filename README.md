@@ -44,15 +44,6 @@ Most of my recent work centers on AI tooling and intelligent automation. I'm par
 
 Nigeria · Open to remote opportunities
 
-
-## Forks and contributions
-
-**AgentGPT** — Fork of [original repo]. I changed [what you actually changed and why].
-
-**atomic-crm** — Fork of [original repo]. I changed [what you actually changed and why].
-
-**vuestic-admin** — Fork of [original repo]. I changed [what you actually changed and why].
-
 ## Get in touch
 
 Open to remote AI engineering roles and client work.
