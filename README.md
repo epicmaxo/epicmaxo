@@ -6,7 +6,7 @@
 
 Building intelligent systems at scale · AI/ML · Distributed Systems · SaaS
 
-[LinkedIn](https://linkedin.com/in/stephen-godspower-3088a93b8) · [Email](mailto:godspowerstephen894@gmail.com) · [Mentrast](https://mentrast.com)
+ [Email](mailto:godspowerstephen894@gmail.com) 
 
 </div>
 
