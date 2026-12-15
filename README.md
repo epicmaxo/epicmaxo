@@ -26,31 +26,6 @@ Most of my recent work centers on AI tooling and intelligent automation. I'm par
 
 ---
 
-## Featured Projects
-
-### 🤖 [AgentGPT](https://github.com/epicmaxo/AgentGPT)
-Assemble, configure, and deploy autonomous AI agents in your browser. Production-ready agent framework with fine-grained control.
-
-### 🛠️ [claude-code](https://github.com/epicmaxo/claude-code)
-An agentic coding tool that lives in your terminal. Understands your codebase and helps you execute routine tasks through natural language — Railway deployment ready.
-
-### 💼 [atomic-crm](https://github.com/epicmaxo/atomic-crm)
-Full-featured CRM built with React, react-admin, and Supabase. Production-grade customer management system.
-
-### 🎨 [vuestic-admin](https://github.com/epicmaxo/vuestic-admin)
-Professional admin dashboard template. Built with Vue 3, Vite, Pinia, and Tailwind CSS. Ready for enterprise deployment.
-
-### 🎫 [EventoEMS](https://github.com/epicmaxo/EventoEMS)
-Event Management System for campus events. Full-stack application handling registration, ticketing, and event planning.
-
-### 💻 [code-playground](https://github.com/epicmaxo/code-playground-)
-Run upstream VS Code on a remote machine with browser access. Deploy your development environment anywhere.
-
-### 🤖 [pid-project-v2](https://github.com/epicmaxo/pid-project-v2)
-AI Engineering CoPilot — Railway deployment ready. Production-grade AI assistant for engineering workflows.
-
----
-
 ## Tech Stack
 
 **Languages:** Python, TypeScript, JavaScript, PHP  
