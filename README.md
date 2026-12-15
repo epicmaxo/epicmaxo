@@ -44,11 +44,7 @@ Most of my recent work centers on AI tooling and intelligent automation. I'm par
 - 🌐 [Mentrast](https://mentrast.com)
 
 Nigeria · Open to remote opportunities
- how about we upgrade ths man lke for clean sht man work ths out gve more explanaton about the project more human sht man that s shttyne concrete result or what you learned.]
 
-**[Repo name]** — [Same format]
-
-**[Repo name]** — [Same format]
 
 ## Forks and contributions
 
